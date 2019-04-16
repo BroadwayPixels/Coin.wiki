@@ -89,7 +89,7 @@ broadwayd
 
 **Step 3: Finish the Wallet Setup.**
 
-Transfer 10 BW to the “collateral address” that tou created using the command “getaccountaddress "MN1"”.
+Transfer 10 BW to the “collateral address” that you created using the command “getaccountaddress "MN1"”.
 Wait until the transaction has the required masternode confirmations.
 Go to Tools. 
 Click Debug console.
