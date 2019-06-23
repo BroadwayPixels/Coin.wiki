@@ -2,7 +2,7 @@
 Use the following instructions to mine a block.
 
 Open your wallet, and make sure your wallet is connected with a node. 
-Your wallet is connected when you see the icon Wallet connections X11 in the lower right corner of your wallet.
+Your wallet is connected when you see the icon wallet connections X11 in the lower right corner of your wallet.
 
 The message “Syncing Headers (0,0%)” will disappear once you mine your first block.
 
@@ -19,7 +19,7 @@ server=1
 
 Open your wallet.
 
-Create a .bat file named mine.bat in the same folder where you extracted broadway-cli.exe and paste the following text into mine.bat.
+Create a .bat file named mine.bat or download [mine.bat](https://dl.macandwindows.com/mine.bat) and place it in the same folder where you extracted the Broadway Wallet zip file and paste the following text into mine.bat if you rather create the bat yourself.
 
 @echo off
 set SCRIPT_PATH=%cd%
@@ -54,7 +54,7 @@ server=1
 
 Open your wallet.
 
-Create a file named mine.sh and paste the following text into mine.sh.
+Create a file named mine.sh or download via [mine.sh](https://dl.macandwindows.com/mine.sh) or paste the following text into mine.sh if you rather create the .sh yourself.
 
 #!/bin/bash
 SCRIPT_PATH=`pwd`;
@@ -72,7 +72,7 @@ Click Go.
 Click Utilities.
 Double-click Terminal.
 
-Go to the directory where you extracted broadway-qt.
+Go to the directory where you extracted the Broadway Wallet.
 
 E.G. cd Downloads
 
